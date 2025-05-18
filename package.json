@@ -1,0 +1,23 @@
+{
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "name": "la-petite-bake-",
+  "version": "1.0.0",
+  "description": "A full-stack bakery portfolio built with Flask, SQL, and Tailwind CSS. Features include a product showcase, contact form, and admin dashboard for managing baked items and messages. Clean, responsive, and perfect for showcasing bakery work online.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bisma-dev18/La-Petite-Bake-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/bisma-dev18/La-Petite-Bake-/issues"
+  },
+  "homepage": "https://github.com/bisma-dev18/La-Petite-Bake-#readme"
+}
